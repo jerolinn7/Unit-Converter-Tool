@@ -23,8 +23,8 @@ It helps users convert measurements from one unit to another easily.
 
 Features
 
-- Kilometers to Miles
-- Miles to Kilometers
+- Kilometers to Metres
+- Metres to Kilometers
 - Celsius to Fahrenheit
 - Fahrenheit to Celsius
 - Kilograms to Grams
