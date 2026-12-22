@@ -50,3 +50,8 @@ This project helps beginners understand Python functions, conditional statements
 Internship
 
 CODTECH IT Solutions – Python Programming Internship
+
+Output :
+
+<img width="1080" height="972" alt="IMG_20261223_001509" src="https://github.com/user-attachments/assets/9c376d99-b4e1-4600-8676-d8e15d47981c" />
+<img width="976" height="420" alt="IMG_20261223_001521" src="https://github.com/user-attachments/assets/b5d35b5e-4983-4fea-aba6-2ef1051572d4" />
